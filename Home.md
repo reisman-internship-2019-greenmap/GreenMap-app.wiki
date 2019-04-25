@@ -1,0 +1,14 @@
+Welcome to the GreenMap-app wiki!
+
+
+Vision API:
+
+https://developers.google.com/vision/android/barcodes-overview?fbclid=IwAR072j2B77KTJuy9-zJFZQBins5sG7nZygVoiGqbaPCMiaCd5SWg2oqWf2c
+
+https://codelabs.developers.google.com/codelabs/bar-codes/#0
+
+https://firebase.google.com/docs/ml-kit/android/read-barcodes
+
+React Native Example:
+
+https://github.com/jondot/awesome-react-native
