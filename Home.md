@@ -12,3 +12,6 @@ https://firebase.google.com/docs/ml-kit/android/read-barcodes
 React Native Example:
 
 https://github.com/jondot/awesome-react-native
+
+Splash Screen as a GIF (code samples from Expo docs):
+https://docs.expo.io/versions/latest/sdk/splash-screen/
