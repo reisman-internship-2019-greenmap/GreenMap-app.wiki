@@ -5,6 +5,8 @@ Vision API:
 
 https://developers.google.com/vision/android/barcodes-overview?fbclid=IwAR072j2B77KTJuy9-zJFZQBins5sG7nZygVoiGqbaPCMiaCd5SWg2oqWf2c
 
+https://developers.google.com/android/reference/com/google/android/gms/vision/barcode/Barcode.html#rawValue
+
 https://codelabs.developers.google.com/codelabs/bar-codes/#0
 
 https://firebase.google.com/docs/ml-kit/android/read-barcodes
