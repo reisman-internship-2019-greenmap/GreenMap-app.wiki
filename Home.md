@@ -9,6 +9,8 @@ https://codelabs.developers.google.com/codelabs/bar-codes/#0
 
 https://firebase.google.com/docs/ml-kit/android/read-barcodes
 
+https://medium.com/cashify-engineering/barcode-reader-using-google-mobile-vision-88b3e9f31668
+
 React Native Example:
 
 https://github.com/jondot/awesome-react-native
