@@ -13,6 +13,11 @@ https://firebase.google.com/docs/ml-kit/android/read-barcodes
 
 https://medium.com/cashify-engineering/barcode-reader-using-google-mobile-vision-88b3e9f31668
 
+Good Design:
+
+https://material.io/design/
+https://material.io/design/material-theming/#using-material-theming
+
 React Native Example:
 
 https://github.com/jondot/awesome-react-native
