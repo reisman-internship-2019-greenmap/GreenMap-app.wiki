@@ -27,5 +27,7 @@ React Best Practices:
 
 https://engineering.musefind.com/our-best-practices-for-writing-react-components-dec3eb5c3fc8
 
+https://hackernoon.com/the-100-correct-way-to-structure-a-react-app-or-why-theres-no-such-thing-3ede534ef1ed
+
 Splash Screen as a GIF (code samples from Expo docs):
 https://docs.expo.io/versions/latest/sdk/splash-screen/
