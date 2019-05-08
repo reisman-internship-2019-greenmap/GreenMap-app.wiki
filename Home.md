@@ -16,11 +16,16 @@ https://medium.com/cashify-engineering/barcode-reader-using-google-mobile-vision
 Good Design:
 
 https://material.io/design/
+
 https://material.io/design/material-theming/#using-material-theming
 
 React Native Example:
 
 https://github.com/jondot/awesome-react-native
+
+React Best Practices:
+
+https://engineering.musefind.com/our-best-practices-for-writing-react-components-dec3eb5c3fc8
 
 Splash Screen as a GIF (code samples from Expo docs):
 https://docs.expo.io/versions/latest/sdk/splash-screen/
